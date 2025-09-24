@@ -4,7 +4,7 @@
             <h2 class="font-semibold text-xl text-gray-800 leading-tight">
                 {{ __('My Tasks') }}
             </h2>
-            <a href="{{ route('tasks.create') }}" class="inline-flex items-center px-4 py-2 bg-black border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-gray-800 focus:bg-gray-800 active:bg-black focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 transition ease-in-out duration-150">
+            <a href="{{ route('tasks.create') }}" class="btn-black">
                 Add New Task
             </a>
         </div>
@@ -70,7 +70,7 @@
                         
                         <!-- Quick Add Task Button -->
                         <div class="mt-6 text-center">
-                            <a href="{{ route('tasks.create') }}" class="inline-flex items-center px-6 py-3 rounded-lg text-sm font-medium text-white bg-black hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 transition ease-in-out duration-150">
+                            <a href="{{ route('tasks.create') }}" class="btn-black px-6 py-3 rounded-lg text-sm font-medium">
                                 Add Another Task
                             </a>
                         </div>
@@ -82,7 +82,7 @@
                             <h3 class="mt-2 text-sm font-medium text-gray-900">No tasks</h3>
                             <p class="mt-1 text-sm text-gray-500">Get started by creating a new task.</p>
                             <div class="mt-6">
-                                <a href="{{ route('tasks.create') }}" class="inline-flex items-center px-4 py-2 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-black hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-black">
+                                <a href="{{ route('tasks.create') }}" class="btn-black shadow-sm text-sm font-medium rounded-md">
                                     <svg class="-ml-1 mr-2 h-5 w-5" fill="currentColor" viewBox="0 0 20 20">
                                         <path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd"/>
                                     </svg>
@@ -98,7 +98,7 @@
 
     <!-- Floating Action Button for Mobile -->
     <div class="fixed bottom-6 right-6 sm:hidden">
-    <a href="{{ route('tasks.create') }}" class="bg-black hover:bg-gray-800 text-white rounded-full p-4 shadow-lg focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 transition ease-in-out duration-150">
+    <a href="{{ route('tasks.create') }}" class="btn-black rounded-full p-4 shadow-lg">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
             </svg>

@@ -1,3 +1,14 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Base layer so Tailwind utilities can still tweak if needed */
+@layer components {
+	.btn-black {
+		@apply inline-flex items-center px-4 py-2 bg-black border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-gray-800 focus:bg-gray-800 active:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed transition ease-in-out duration-150;
+	}
+}
+
+/* Utility helper class if you want to force black anywhere */
+/* Helper (unused now, kept for future) */
+.bg-all-black * { background-color:#000!important;color:#fff!important; }

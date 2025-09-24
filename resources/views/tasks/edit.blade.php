@@ -52,7 +52,7 @@
                             <a href="{{ route('tasks.index') }}" class="bg-gray-600 hover:bg-gray-500 text-white font-bold py-2 px-4 rounded focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2">
                                 Cancel
                             </a>
-                            <button type="submit" class="bg-black hover:bg-gray-800 text-white font-bold py-2 px-4 rounded focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2">
+                            <button type="submit" class="btn-black font-bold py-2 px-4 rounded">
                                 Update Task
                             </button>
                         </div>

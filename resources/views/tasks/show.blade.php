@@ -5,7 +5,7 @@
                 {{ __('Task Details') }}
             </h2>
             <div class="flex space-x-2">
-                <a href="{{ route('tasks.edit', $task) }}" class="bg-black hover:bg-gray-800 text-white font-bold py-2 px-4 rounded focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2">
+                <a href="{{ route('tasks.edit', $task) }}" class="btn-black font-bold py-2 px-4 rounded">
                     Edit
                 </a>
                 <a href="{{ route('tasks.index') }}" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2">
@@ -52,7 +52,7 @@
 
                         <div class="flex items-center justify-between mt-8 pt-6 border-t border-gray-200">
                             <div class="flex space-x-4">
-                                <a href="{{ route('tasks.edit', $task) }}" class="inline-flex items-center px-4 py-2 bg-black border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-gray-800 focus:bg-gray-800 active:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 transition ease-in-out duration-150">
+                                <a href="{{ route('tasks.edit', $task) }}" class="btn-black">
                                     <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
                                     </svg>
